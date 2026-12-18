@@ -10,7 +10,7 @@ API desenvolvida no contexto do Trabalho de Conclusão de Curso em Engenharia de
 
 - Coleta de avaliações com Selenium.
 - Análise textual de sentimentos com serviços de inteligência artificial do Azure.
-- Integração conceitual com a extensão [Google Maps Sorter](https://github.com/Jean-Paul-Gretred/Google-Maps-Sorter-TCC).
+- Integração conceitual com a extensão [Classificador de Estabelecimentos no Google Maps](https://github.com/Jean-Paul-Gretred/Classificador-Google-Maps-TCC).
 
 ## Tecnologias
 
